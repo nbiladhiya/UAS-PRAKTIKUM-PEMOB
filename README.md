@@ -1,56 +1,16 @@
-📱 Device Simulator
+# 🎨 Konsep Desain
+modern dan responsif.Aplikasi juga dilengkapi dengan **KTM Digital Universitas Islam Riau** yang dapat dibalik untuk menampilkan informasi mahasiswa.
 
-Untuk memudahkan proses demonstrasi pada mata kuliah Praktikum Pemrograman Mobile (React Native & Expo), aplikasi menyediakan fitur Device Simulator.
+## 📱 Device Simulator
 
-Pengguna dapat memilih dua mode tampilan, yaitu:
+Aplikasi menyediakan dua mode tampilan, yaitu **Phone Mode** untuk mensimulasikan tampilan di perangkat Android/iOS dan **Desktop Mode** untuk memudahkan penggunaan saat presentasi melalui browser.
 
-Phone Simulator, yang menampilkan aplikasi di dalam frame smartphone sehingga memberikan pengalaman seperti menjalankan aplikasi secara langsung melalui perangkat Android maupun iOS.
-Desktop Mode, yang mengubah tampilan menjadi lebih lebar sehingga lebih nyaman digunakan saat melakukan presentasi atau demonstrasi melalui browser.
-🌟 Fitur Utama
-👤 Profil Mahasiswa
+## 🌟 Fitur Utama
 
-Aplikasi telah dipersonalisasi menggunakan identitas mahasiswa sehingga memberikan kesan lebih nyata saat digunakan.
-
-Informasi yang ditampilkan meliputi:
-
-Nama Mahasiswa
-NPM
-Program Studi Teknik Informatika
-Fakultas Teknik
-Universitas Islam Riau
-Email akademik
-Informasi akademik seperti jumlah SKS yang telah ditempuh, IPK, status mahasiswa aktif, serta informasi mata kuliah Praktikum Pemrograman Mobile.
-🔔 Sistem Notifikasi Akademik
-
-Aplikasi dilengkapi dengan halaman notifikasi yang menampilkan berbagai informasi akademik, seperti jadwal ujian, pengumuman kampus, dan informasi nilai.
-
-Setiap notifikasi memiliki kategori prioritas, seperti:
-
-Penting
-Informasi
-Rutin
-
-Selain itu, tersedia fitur simulasi notifikasi yang dapat menampilkan pemberitahuan secara langsung beserta jumlah notifikasi yang belum dibaca.
-
-🛒 KampusMarket Marketplace
-
-Fitur utama aplikasi adalah marketplace sederhana yang memanfaatkan DummyJSON API sebagai sumber data produk.
-
-Beberapa fitur yang tersedia antara lain:
-
-Login dengan validasi untuk memastikan nama, email, dan password telah diisi dengan format yang benar.
-Katalog produk menggunakan FlatList sehingga proses pemuatan data tetap ringan meskipun jumlah produk cukup banyak.
-Pencarian produk secara langsung berdasarkan kata kunci.
-Filter dan pengurutan produk berdasarkan kategori, harga, maupun rating.
-Halaman detail produk yang menampilkan informasi lengkap mengenai barang yang dipilih.
-Integrasi WhatsApp untuk mempermudah proses negosiasi dengan penjual melalui pesan yang telah disiapkan secara otomatis.
-Wishlist dan Keranjang sebagai tempat menyimpan produk favorit sebelum melakukan proses checkout.
-Simulasi transaksi COD di lingkungan Universitas Islam Riau sehingga sesuai dengan konsep jual beli antar mahasiswa.
-✨ Keunggulan Aplikasi
-Antarmuka modern dengan tema Soft Pink Elegant.
-Desain responsif untuk berbagai ukuran layar.
-Menggunakan komponen yang dapat digunakan kembali sehingga struktur kode lebih rapi.
-Mengimplementasikan React Navigation, State Management, dan Networking API sesuai materi Praktikum Pemrograman Mobile.
-Mengambil data produk secara langsung dari DummyJSON API.
-Menampilkan status loading, berhasil, maupun gagal saat proses pengambilan data.
-Memiliki tampilan yang sederhana, mudah dipahami, dan nyaman digunakan saat presentasi.
+* **Login** dengan validasi nama, email, dan password.
+* **Katalog Produk** menggunakan data dari **DummyJSON API**.
+* **Pencarian dan Filter** produk berdasarkan kata kunci, kategori, harga, dan rating.
+* **Detail Produk** menampilkan informasi lengkap setiap barang.
+* **Wishlist & Keranjang** untuk menyimpan produk dan simulasi checkout.
+* **Profil Mahasiswa** berisi identitas, informasi akademik, dan status mahasiswa.
+* **Notifikasi Akademik** untuk menampilkan informasi penting seperti jadwal ujian dan pengumuman kampus.
