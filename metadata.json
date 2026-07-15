@@ -1,0 +1,6 @@
+{
+  "name": "KampusMarket & Student Profile",
+  "description": "Aplikasi Profil Mahasiswa dan Marketplace Kampus 'KampusMarket' dengan nuansa clean minimalist pink soft elegant untuk memenuhi UAS Praktikum Pemrograman Mobile oleh Dwi Nabila Dhiya Ulhaq.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
